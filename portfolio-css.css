@@ -1,0 +1,56 @@
+body {
+        font-family:"Times New Roman", Times, serif;
+        font-style: normal;
+        color: black;
+        background-color: #f0f0f0;
+        margin: 1in;
+        margin-top: .5in;
+    }
+
+    h1 {
+        color: black;
+        text-align: center;
+        text-underline-position: below;
+        text-decoration-line: underline;
+    }
+
+    .container {
+        width: 80%;
+        margin: 0.5in;
+        padding: 70px;
+        background-color: white;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    #date-container {
+  text-align: center;
+  color: red;
+    }
+
+    .section {
+  text-align: left;
+  color: black;
+}
+
+* {
+  text-align: auto;
+  color: black;
+}
+
+    table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+    }
+
+
+  .red:hover {
+    color: red;
+  }
+
+  section h3 {
+  background-color: lightblue;
+}
+
+
+ul {list-style-type: square;}
+    div {}
